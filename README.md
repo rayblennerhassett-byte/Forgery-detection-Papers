@@ -31,7 +31,7 @@ description: >-
 * [x] [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](backbone/vit.md) (_ICLR '21_) **\[**[**Paper**](https://arxiv.org/abs/2010.11929)**]** **\[**[**Code**](https://github.com/google-research/vision\_transformer)**]**
 * [x] [Multi-Dimensional Model Compression of Vision Transformer](backbone/multi-dimensional-compression-vit.md) (_ICME '22_) **\[**[**Paper**](https://arxiv.org/abs/2201.00043)**]**
 * [x] Deep Residual Learning for Image Recognition (_CVPR '16_) **\[**[**Paper**](https://arxiv.org/abs/1512.03385)**]**
-* [ ] Generative Adversarial Networks (_NeurIPS '14_) **\[**[**Paper**](https://papers.nips.cc/paper/2014/hash/5ca3e9b122f61f8f06494c97b1afccf3-Abstract.html)**]**
+* [x] [Generative Adversarial Networks](backbone/gan.md) (_NeurIPS '14_) **\[**[**Paper**](https://papers.nips.cc/paper/2014/hash/5ca3e9b122f61f8f06494c97b1afccf3-Abstract.html)**]**
 * [ ] Masked Auto-Encoders Meet Generative Adversarial Networks and Beyond (_CVPR '23_) **\[**[**Paper**](https://feizc.github.io/resume/ganmae.pdf)**]**
 * [ ] A Kernel Perspective of Skip Connections in Convolutional Networks (_ICLR '23_) **\[**[**Paper**](https://arxiv.org/abs/2211.14810)**]**
 * [ ] EfficientViT: Memory Efficient Vision Transformer with Cascaded Group Attention (_CVPR '23_) **\[**[**Paper**](https://arxiv.org/abs/2305.07027)**]** **\[**[**Code**](https://github.com/microsoft/Cream/tree/main/EfficientViT)**]** **\[**[**Note\_community**](https://blog.csdn.net/P\_LarT/article/details/130687567)**]**
